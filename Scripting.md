@@ -2,8 +2,6 @@
 
 ### Table of Contents
 
-<div class="doctext">
-
 *   **[Loading and Deleting Molecules](#molecules)**
 *   **[Loading and Deleting Maps and Grids](#maps)**
 *   **[Display Styles for Atoms and Bonds](#display)**
