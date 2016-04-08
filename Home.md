@@ -1,3 +1,3 @@
 Welcome to the openastexviewer wiki!
 
-[scripting]
+[[Scripting|Scripting]]
