@@ -1,34 +1,3 @@
-| [Home](/web/) |
-| [Overview](overview.html) |
-| Demos |
-| [Javascript](jsinterface.html) |
-| [Thinlet](thinlet.html) |
-| [Multiple](multiple.html) |
-| [Image gallery](gallery.html) |
-| Documentation |
-| [Installation](install.html) |
-| [Scripting](scripting.html) |
-| [Usage](interface.html) |
-| [Programming](programming.html) |
-| [Javadoc](javadoc/ "Opens in new window") |
-| [User commands](user.html) |
-| [Compilation](compiling.html) |
-| [Download](download.html) |
-| [License](license.html) |
-| <script type="text/javascript" language="javascript"><!-- // eMail Obfuscator Script 2.1 by Tim Williams - freeware { // coded = "zvxr_un9bau391+u3bznvy,p3z" coded = "79t5pcdthfxtgtb+v77v1t3px1,r73" cipher = "aZbYcXdWeVfUgThSiRjQkPlOmNnMoLpKqJrIsHtGuFvEwDxCyBzA1234567890" shift=coded.length link="" for (i=0; i<coded.length; i++){ if(coded.charAt(i) == ','){ link += '.' }else if(coded.charAt(i) == '+'){ link += '@' }else if (cipher.indexOf(coded.charAt(i))==-1){ ltr=coded.charAt(i) link+=(ltr) }else { ltr = (cipher.indexOf(coded.charAt(i))-shift+cipher.length) % cipher.length link+=(cipher.charAt(ltr)) } } document.write("<a href='mailto:"+link+"?subject=OpenAstexViewer'>Contact</a>") } //--></script>
-
-<noscript>
-
-Sorry, but a Javascript-enabled browser is required to email me.
-
-</noscript>
-
- |
-
-</div>
-
-<div id="content">
-
 ## OpenAstexViewer Scripting Language
 
 ### Table of Contents
